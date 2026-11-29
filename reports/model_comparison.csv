@@ -1,0 +1,4 @@
+,CV AUC (train),Validation AUC,AUC gain vs. LR (95% CI),selected,OOT test AUC
+Logistic Regression,0.7425,0.744,,True,0.7401
+Random Forest,0.7434,0.7411,-0.0027 [-0.0086; +0.0034],False,
+Gradient Boosting,0.7447,0.7448,+0.0009 [-0.0040; +0.0059],False,

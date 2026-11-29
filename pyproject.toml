@@ -1,0 +1,10 @@
+[project]
+name = "telecom-late-payment-prediction"
+version = "1.0.0"
+description = "Predicting late bill payments for a telecom (simulated data)"
+authors = [{ name = "Talita Dias" }]
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
